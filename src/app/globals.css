@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: theme(colors.primary);
+    --color-secondary: theme(colors.secondary);
+    --color-accent: theme(colors.accent);
+    --color-background: theme(colors.background);
+    --color-foreground: theme(colors.foreground);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: 'Inter', sans-serif;
+  }
+}
